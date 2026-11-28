@@ -213,16 +213,14 @@ public class Output {
    public static void clearScreen() {
       if (terminal == null) return;
 
-      // This looks up the OS-specific "clear" command (like 'cls' or 'clear')
-      terminal.puts(Capability.clear_screen);
-      terminal.puts(Capability.cursor_home);
+      if (System.getProperty("os.name").toLowerCase().contains("win")) {
+         // Windows / Take Command: clear scrollback + viewport + home
+         terminal.writer().print("\033[3J\033[2J\033[H");
+      } else {
+         // Linux / macOS: clear visible screen + home (preserves scrollback)
+         terminal.writer().print("\033[2J\033[H");
+      }
 
-      // I had issues with clearing the screen in Linux. This is a failsafe.
-      // \033[2J = Clear entire screen
-      // \033[H  = Move cursor to home (0,0)
-      terminal.writer().print("\033[H\033[2J");
-
-      // Always flush to ensure the command is sent to the screen immediately
       terminal.flush();
    }
 
