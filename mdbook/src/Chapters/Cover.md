@@ -3,7 +3,7 @@
 
 <h1 align="center">A User Guide for the RPNCalc Calculator</h1>
 
-<p align="center">Copyright (c) 2011-2026 Michael Fross<br>
+<p align="center">Copyright (c) 2011-2027 Michael Fross<br>
 <br>
 This document, along RPNCalc, is licensed under the <a href="https://opensource.org/license/mit/">MIT License</a>
 <br><br>

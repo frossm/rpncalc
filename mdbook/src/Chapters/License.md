@@ -11,7 +11,7 @@ The RPNCalc software as well as this User Guide are licensed via the MIT License
 
 [The MIT License](https://opensource.org/licenses/MIT)
 
-Copyright (c) 2011-2026 Michael Fross
+Copyright (c) 2011-2027 Michael Fross
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software
 without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
